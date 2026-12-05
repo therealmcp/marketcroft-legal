@@ -3,32 +3,65 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pike & Main Legal</title>
-  <link rel="stylesheet" href="styles.css" />
+  <title>Pike &amp; Main Legal</title>
+
+  <!-- ===================================================================
+       THIS PAGE HAS MOVED. The live document is at pikeandmain.app/legal.
+
+       GitHub Pages serves static files from this branch and CANNOT return a
+       301, so the redirect is done three ways, and all three are load-bearing:
+
+         rel="canonical"    consolidates search signals onto the real page
+         meta http-equiv    redirects with scripting turned off
+         location.replace() redirects instantly without breaking the back button
+
+       Do NOT delete or rename this repository. Its name is inside the
+       published URL (therealmcp.github.io/marketcroft-legal/), and the App
+       Store / Play Console listings may still point at these addresses.
+       Renaming it breaks every one of them at once.
+       =================================================================== -->
+  <link rel="canonical" href="https://pikeandmain.app/legal" />
+  <meta http-equiv="refresh" content="0; url=https://pikeandmain.app/legal" />
+
+  <style>
+    :root {
+      --text: #093342;
+      --text-secondary: #35515a;
+      --link: #894900;
+      --canvas: #DED6CB;
+      --surface: #FDFDFD;
+    }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--canvas);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 34rem;
+      margin: 1.5rem;
+      padding: 2rem;
+      background: var(--surface);
+      border-radius: 0.75rem;
+    }
+    h1 { font-size: 1.375rem; margin: 0 0 1rem; }
+    p { margin: 0 0 1rem; }
+    a { color: var(--link); font-weight: 600; }
+    .muted { color: var(--text-secondary); font-size: 0.9375rem; margin-bottom: 0; }
+  </style>
 </head>
 <body>
-  <main class="container">
-    <header class="header">
-      <h1>Pike & Main Legal</h1>
-      <p class="muted">Policies and terms for the Pike & Main app.</p>
-    </header>
-
-    <section class="card">
-      <h2>Documents</h2>
-      <ul>
-        <li><a href="./privacy.html">Privacy Policy</a></li>
-        <li><a href="./terms.html">Terms of Service</a></li>
-        <li><a href="./delete-account.html">How to Delete Your Account</a></li>
-      </ul>
-    </section>
-
-    <footer class="footer muted">
-      © <span id="y"></span> Pike & Main
-    </footer>
+  <main>
+    <h1>This page has moved</h1>
+    <p>The Pike &amp; Main legal documents now live at
+      <a href="https://pikeandmain.app/legal">pikeandmain.app/legal</a>.</p>
+    <p class="muted">You should be taken there automatically. If nothing happens, use the link above.</p>
   </main>
-
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-  </script>
+  <script>location.replace("https://pikeandmain.app/legal");</script>
 </body>
 </html>

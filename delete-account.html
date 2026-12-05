@@ -1,74 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Delete Your Pike & Main Account</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delete Your Pike &amp; Main Account</title>
+
+  <!-- ===================================================================
+       THIS PAGE HAS MOVED. The live page is at
+       pikeandmain.app/legal/delete-account, and that is the only maintained
+       copy. Google Play requires a reachable account-deletion URL, and this
+       address may still be the one in the Play Console listing.
+
+       SO THIS STUB IS NOT EMPTY ON PURPOSE. Unlike the privacy and terms
+       stubs, it keeps the deletion route and the support address visible, so
+       that a reviewer who lands here with scripting disabled, or who does not
+       follow the refresh, still gets a working answer rather than a bare
+       "this moved". Keep the fallback short: the full policy belongs on the
+       site, and two long copies drift.
+
+       The redirect is done three ways, all load-bearing: rel="canonical"
+       (search signals), meta http-equiv (works with scripting off),
+       location.replace() (instant, keeps the back button working). GitHub
+       Pages serves static files and cannot return a 301.
+
+       Do NOT delete or rename this repository. Its name is inside the
+       published URL, and the store listings may still point here.
+       =================================================================== -->
+  <link rel="canonical" href="https://pikeandmain.app/legal/delete-account" />
+  <meta http-equiv="refresh" content="0; url=https://pikeandmain.app/legal/delete-account" />
+
   <style>
+    :root {
+      --text: #093342;
+      --text-secondary: #35515a;
+      --link: #894900;
+      --canvas: #DED6CB;
+      --surface: #FDFDFD;
+    }
     body {
-      font-family: Arial, sans-serif;
-      max-width: 800px;
-      margin: 40px auto;
-      padding: 20px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--canvas);
+      color: var(--text);
       line-height: 1.6;
-      color: #333;
     }
-    h1, h2 {
-      color: #111;
+    main {
+      max-width: 34rem;
+      margin: 1.5rem;
+      padding: 2rem;
+      background: var(--surface);
+      border-radius: 0.75rem;
     }
-    ul {
-      margin-left: 20px;
-    }
-    .email {
-      font-weight: bold;
-    }
+    h1 { font-size: 1.375rem; margin: 0 0 1rem; }
+    h2 { font-size: 1.0625rem; margin: 1.5rem 0 0.5rem; }
+    p { margin: 0 0 1rem; }
+    ol { margin: 0 0 1rem; padding-left: 1.5rem; }
+    a { color: var(--link); font-weight: 600; }
+    .muted { color: var(--text-secondary); font-size: 0.9375rem; margin-bottom: 0; }
   </style>
 </head>
 <body>
+  <main>
+    <h1>Delete Your Pike &amp; Main Account</h1>
+    <p>This page has moved to
+      <a href="https://pikeandmain.app/legal/delete-account">pikeandmain.app/legal/delete-account</a>.</p>
 
-  <h1>Delete Your Pike & Main Account</h1>
+    <h2>How to delete your account</h2>
+    <p>In the app: go to <strong>Profile</strong>, scroll to the bottom, tap
+      <strong>Delete Account</strong>, and confirm.</p>
+    <p>If you do not use the app, email us from the address on your account and we will delete it
+      for you: <a href="mailto:support@pikeandmain.app">support@pikeandmain.app</a></p>
+    <p>Either way, your account and associated personal data are permanently deleted within 30 days
+      of confirmation. Full details, including what is deleted and what may be retained, are on the
+      page linked above.</p>
 
-  <p>
-    You can delete your Pike & Main account at any time directly within the app.
-  </p>
-
-  <h2>How to Delete Your Account</h2>
-
-  <p>In the app:</p>
-  <ol>
-    <li>Go to <strong>Profile</strong></li>
-    <li>Scroll to the bottom</li>
-    <li>Tap <strong>Delete Account</strong></li>
-    <li>Confirm your request</li>
-  </ol>
-
-  <p>
-    Your account and associated personal data will be permanently deleted within 30 days of confirmation.
-  </p>
-
-  <h2>What Information Is Deleted</h2>
-
-  <ul>
-    <li>Your profile information</li>
-    <li>Favorites</li>
-    <li>Store interactions</li>
-    <li>Any user-generated content associated with your account</li>
-  </ul>
-
-  <h2>Data That May Be Retained</h2>
-
-  <p>
-    We may retain certain information if required for legal, security, or regulatory purposes.
-    Any retained data will be limited to what is necessary and handled in accordance with our Privacy Policy.
-  </p>
-
-  <h2>Need Help?</h2>
-
-  <p>
-    If you are unable to access your account or need assistance, please contact:
-  </p>
-
-  <p class="email">support@pikeandmain.app</p>
-
+    <p class="muted">You should be taken there automatically. If nothing happens, use the link above.</p>
+  </main>
+  <script>location.replace("https://pikeandmain.app/legal/delete-account");</script>
 </body>
 </html>
