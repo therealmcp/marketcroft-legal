@@ -3,246 +3,66 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pike & Main Privacy Policy</title>
+  <title>Pike &amp; Main Privacy Policy</title>
+
+  <!-- ===================================================================
+       THIS PAGE HAS MOVED. The live Privacy Policy is at
+       pikeandmain.app/legal/privacy, and it is the ONLY maintained copy.
+
+       Do not re-add policy text here. Two copies of a legal document drift,
+       and the one served here went 89 days with a Last Updated date that was
+       already wrong. One document, one home.
+
+       GitHub Pages serves static files from this branch and CANNOT return a
+       301, so the redirect is done three ways, and all three are load-bearing:
+       rel="canonical" (search signals), meta http-equiv (works with scripting
+       off), location.replace() (instant, keeps the back button working).
+
+       Do NOT delete or rename this repository. Its name is inside the
+       published URL, and the store listings may still point here.
+       =================================================================== -->
+  <link rel="canonical" href="https://pikeandmain.app/legal/privacy" />
+  <meta http-equiv="refresh" content="0; url=https://pikeandmain.app/legal/privacy" />
 
   <style>
+    :root {
+      --text: #093342;
+      --text-secondary: #35515a;
+      --link: #894900;
+      --canvas: #DED6CB;
+      --surface: #FDFDFD;
+    }
     body {
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
       margin: 0;
-      background: #fafafa;
-      color: #111;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--canvas);
+      color: var(--text);
       line-height: 1.6;
     }
-
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 32px 20px;
-      background: #fff;
+    main {
+      max-width: 34rem;
+      margin: 1.5rem;
+      padding: 2rem;
+      background: var(--surface);
+      border-radius: 0.75rem;
     }
-
-    h1 {
-      margin-bottom: 8px;
-    }
-
-    h2 {
-      margin-top: 28px;
-      border-bottom: 1px solid #eee;
-      padding-bottom: 4px;
-    }
-
-    p, li {
-      font-size: 15px;
-    }
-
-    ul {
-      padding-left: 20px;
-    }
-
-    .muted {
-      opacity: 0.7;
-      font-size: 14px;
-    }
-
-    a {
-      color: #1a73e8;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    footer {
-      margin-top: 40px;
-      padding-top: 20px;
-      border-top: 1px solid #eee;
-      font-size: 14px;
-      opacity: 0.8;
-    }
+    h1 { font-size: 1.375rem; margin: 0 0 1rem; }
+    p { margin: 0 0 1rem; }
+    a { color: var(--link); font-weight: 600; }
+    .muted { color: var(--text-secondary); font-size: 0.9375rem; margin-bottom: 0; }
   </style>
 </head>
-
 <body>
-
-<main class="container">
-
-  <p><a href="./index.html">← Back to Legal Home</a></p>
-
-  <h1>Pike & Main Privacy Policy</h1>
-
-  <p class="muted"><strong>Last Updated:</strong> February 13, 2026</p>
-
-  <p>
-    Pike & Main (“Pike & Main,” “we,” “us,” “our”) operates a mobile marketplace
-    application connecting customers with local merchants (the “Service”).
-    This Privacy Policy explains how we collect, use, disclose, and safeguard
-    your information.
-  </p>
-
-  <h2>1. Information We Collect</h2>
-
-  <h3>A. Information You Provide</h3>
-  <ul>
-    <li>Name and email address</li>
-    <li>Account login credentials and authentication tokens</li>
-    <li>Optional profile information</li>
-    <li>Merchant store and product information</li>
-    <li>Order and fulfillment details</li>
-  </ul>
-
-  <h3>B. Automatically Collected Information</h3>
-  <ul>
-    <li>Device type and operating system</li>
-    <li>App version and language settings</li>
-    <li>Crash reports and diagnostics</li>
-    <li>Usage and interaction data</li>
-    <li>IP address and log data</li>
-  </ul>
-
-  <h3>C. Camera and Media Access</h3>
-  <p>
-    Pike & Main may request access to your device’s camera and photo library
-    to enable features such as:
-  </p>
-
-  <ul>
-    <li>Uploading product images</li>
-    <li>Adding store and profile photos</li>
-    <li>Managing marketplace listings</li>
-  </ul>
-
-  <p>
-    We only access your camera or photos when you initiate these actions.
-    We do not collect images without your consent.
-  </p>
-
-  <h3>D. Push Notifications</h3>
-  <p>
-    If enabled, we collect a device notification token to send:
-  </p>
-
-  <ul>
-    <li>Order updates</li>
-    <li>Account alerts</li>
-    <li>Marketplace notifications</li>
-  </ul>
-
-  <h3>E. Payment Information (Stripe)</h3>
-  <p>
-    Payments are processed by third-party payment providers such as Stripe.
-    Pike & Main does not store full credit card numbers or sensitive payment data.
-  </p>
-
-  <h3>F. Location Data (Optional)</h3>
-  <p>
-    If enabled, we may collect location information to support nearby store
-    discovery. You may disable this at any time.
-  </p>
-
-  <h2>2. Technology Providers</h2>
-
-  <p>
-    Pike & Main uses the following providers:
-  </p>
-
-  <ul>
-    <li>Supabase for authentication, database, and file storage</li>
-    <li>Stripe for payment processing</li>
-    <li>Push notification delivery services</li>
-  </ul>
-
-  <p>
-    These providers process data according to their own privacy policies.
-  </p>
-
-  <h2>3. How We Use Information</h2>
-
-  <ul>
-    <li>Provide and operate the Service</li>
-    <li>Manage accounts and authentication</li>
-    <li>Enable marketplace features</li>
-    <li>Process payments and orders</li>
-    <li>Send notifications</li>
-    <li>Improve performance and reliability</li>
-    <li>Prevent fraud and abuse</li>
-    <li>Comply with legal obligations</li>
-  </ul>
-
-  <h2>4. Information Sharing</h2>
-
-  <p>We do not sell personal data.</p>
-
-  <p>We may share information with:</p>
-
-  <ul>
-    <li>Merchants for order fulfillment</li>
-    <li>Service providers</li>
-    <li>Legal authorities when required</li>
-    <li>Successor entities in business transfers</li>
-  </ul>
-
-  <h2>5. Data Retention</h2>
-
-  <p>
-    We retain information only as long as necessary to provide services,
-    comply with laws, and resolve disputes.
-  </p>
-
-  <h2>6. Security</h2>
-
-  <p>
-    We use reasonable technical and organizational measures to protect data.
-    However, no system is completely secure.
-  </p>
-
-  <h2>7. User Rights and Controls</h2>
-
-  <ul>
-    <li>Access and update your account</li>
-    <li>Delete your account</li>
-    <li>Revoke device permissions</li>
-    <li>Opt out of non-essential notifications</li>
-  </ul>
-
-  <h2>8. Children’s Privacy</h2>
-
-  <p>
-    Pike & Main is not intended for children under 13.
-  </p>
-
-  <h2>9. International Users</h2>
-
-  <p>
-    Data may be processed in the United States or other jurisdictions.
-  </p>
-
-  <h2>10. Camera Disclosure (Google Play)</h2>
-
-  <p>
-    Camera access is used solely for capturing and uploading photos
-    for listings and profiles. It is never used in the background.
-  </p>
-
-  <h2>11. Policy Updates</h2>
-
-  <p>
-    We may update this policy periodically. Continued use indicates acceptance.
-  </p>
-
-  <h2>12. Contact Us</h2>
-
-  <p>
-    Pike & Main<br>
-    Email: support@pikeandmain.app<br>
-    Website: https://pikeandmain.app
-  </p>
-
-  <footer>
-    © 2026 Pike & Main. All rights reserved.
-  </footer>
-
-</main>
-
+  <main>
+    <h1>This page has moved</h1>
+    <p>The Pike &amp; Main Privacy Policy now lives at
+      <a href="https://pikeandmain.app/legal/privacy">pikeandmain.app/legal/privacy</a>.</p>
+    <p class="muted">You should be taken there automatically. If nothing happens, use the link above.</p>
+  </main>
+  <script>location.replace("https://pikeandmain.app/legal/privacy");</script>
 </body>
 </html>
